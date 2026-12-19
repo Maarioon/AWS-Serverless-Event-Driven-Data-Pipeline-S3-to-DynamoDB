@@ -1,6 +1,6 @@
 # AWS Serverless Event-Driven Data Pipeline (S3 to DynamoDB)
 
-> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md)** and the **[hands-on walkthrough](docs/WALKTHROUGH.md).** The guide walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
 
 Partner CSV files land in S3, an SQS FIFO queue buffers the events, and Lambda writes records to DynamoDB in batches of 25 with a DLQ for failures.
 
